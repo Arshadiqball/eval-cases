@@ -1,0 +1,24 @@
+{
+  "cases": [
+    {
+      "input": "lines 10 and 5",
+      "expected": "15"
+    },
+    {
+      "input": "lines 2 and 2",
+      "expected": "4"
+    },
+    {
+      "input": "lines 0 and 3",
+      "expected": "3"
+    },
+    {
+      "input": "no lines",
+      "expected": "0"
+    },
+    {
+      "input": "line 8",
+      "expected": "8"
+    }
+  ]
+}
